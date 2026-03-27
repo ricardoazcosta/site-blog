@@ -1,0 +1,17 @@
+{
+  "workbench.iconTheme": "helium-icon-theme",
+  "workbench.colorTheme": "OM Theme (Default Dracula Italic)",
+  "workbench.productIconTheme": "macos-modern",
+  "workbench.editor.labelFormat": "short",
+  "editor.formatOnSave": true,
+  "editor.fontLigatures": true,
+  "editor.fontFamily": "FiraCode Nerd Font Mono",
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.8,
+  "editor.rulers": [100, 120],
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "eslint.format.enable": true,
+  "css.validate": false,
+  "less.validate": false,
+  "scss.validate": false
+}

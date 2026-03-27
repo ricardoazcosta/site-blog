@@ -1,3 +1,4 @@
+import { Button } from "@/components/ui/button";
 import { Geist, Geist_Mono } from "next/font/google";
 
 const geistSans = Geist({
@@ -15,7 +16,9 @@ export default function Home() {
     <div
       className={`${geistSans.className} ${geistMono.className} flex min-h-screen items-center justify-center bg-zinc-50 font-sans`}
     >
-      <h2 className="text-2xl font-extrabold text-violet-700">hello world</h2>
+      <Button variant="outline" size="lg">
+        hello world
+      </Button>
     </div>
   );
 }
